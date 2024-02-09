@@ -6,6 +6,10 @@ Not Allowed
 For example, the following is ill-defined:
 
 ```
+=================
+Top Level Section
+=================
+
 A Parent Section
 ----------------
 
@@ -17,7 +21,7 @@ A Parent Section
       ----------------------
 ```
 
-The reason is that the section hierarchy is no longer necessarily be a tree: the parent section is being added to from within a deeper level in the document tree, and this is not a structure that reStructuredText currently supports.
+The reason is that the section hierarchy is no longer necessarily be a tree: the parent section's parent, the Top Level section, is being added to from within a deeper level in the document tree and this is not a structure that reStructuredText currently supports.
 
 Allowed (Linear Section Structure)
 ----------------------------------
